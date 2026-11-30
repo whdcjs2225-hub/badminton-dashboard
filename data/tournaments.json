@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "seedCheckedAt": "2026-11-23",
-  "lastAttemptAt": "2026-11-24T05:14:09.281Z",
-  "lastSuccessfulRefreshAt": "2026-11-24T05:14:09.281Z",
+  "lastAttemptAt": "2026-11-30T07:35:37.231Z",
+  "lastSuccessfulRefreshAt": "2026-11-30T07:35:37.231Z",
   "lastRun": {
-    "at": "2026-11-24T05:14:09.281Z",
-    "event": "workflow_dispatch",
-    "id": "45331591973",
+    "at": "2026-11-30T07:35:37.231Z",
+    "event": "schedule",
+    "id": "46374866690",
     "attempt": "1",
-    "url": "https://github.com/whdcjs2225-hub/badminton-dashboard/actions/runs/45331591973",
+    "url": "https://github.com/whdcjs2225-hub/badminton-dashboard/actions/runs/46374866690",
     "probe": false
   },
   "tournaments": [
@@ -103,7 +103,7 @@
     },
     {
       "firstSeen": "2026-10-10",
-      "lastChecked": "2026-11-24",
+      "lastChecked": "2026-11-30",
       "detailLastChecked": "2026-11-24",
       "publishedAt": null,
       "modifiedAt": null,
@@ -161,8 +161,8 @@
       "platformAliases": [
         "game-4279"
       ],
-      "lastListSeenAt": "2026-11-24T05:14:09.281Z",
-      "lastBasicDetailCheckAt": "2026-11-24T05:14:09.281Z"
+      "lastListSeenAt": "2026-11-30T07:35:37.231Z",
+      "lastBasicDetailCheckAt": "2026-11-30T07:35:37.231Z"
     },
     {
       "firstSeen": "2026-11-23",
@@ -218,7 +218,7 @@
       "platformAliases": [
         "bk-4055"
       ],
-      "lastListSeenAt": "2026-11-24T05:14:09.281Z"
+      "lastListSeenAt": "2026-11-30T07:35:37.231Z"
     },
     {
       "firstSeen": "2026-11-23",
@@ -618,11 +618,11 @@
         "bk-4040",
         "ohmy-26947ea15b694b"
       ],
-      "lastListSeenAt": "2026-11-24T05:14:09.281Z"
+      "lastListSeenAt": "2026-11-30T07:35:37.231Z"
     },
     {
       "firstSeen": "2026-09-21",
-      "lastChecked": "2026-11-24",
+      "lastChecked": "2026-11-30",
       "detailLastChecked": "2026-11-24",
       "publishedAt": null,
       "modifiedAt": null,
@@ -679,8 +679,8 @@
         "chungju",
         "game-4348"
       ],
-      "lastListSeenAt": "2026-11-24T05:14:09.281Z",
-      "lastBasicDetailCheckAt": "2026-11-24T05:14:09.281Z"
+      "lastListSeenAt": "2026-11-30T07:35:37.231Z",
+      "lastBasicDetailCheckAt": "2026-11-30T07:35:37.231Z"
     },
     {
       "firstSeen": "2026-10-10",
@@ -739,11 +739,11 @@
       "platformAliases": [
         "bk-3989"
       ],
-      "lastListSeenAt": "2026-11-24T05:14:09.281Z"
+      "lastListSeenAt": "2026-11-30T07:35:37.231Z"
     },
     {
       "firstSeen": "2026-11-16",
-      "lastChecked": "2026-11-24",
+      "lastChecked": "2026-11-30",
       "detailLastChecked": "2026-11-24",
       "publishedAt": null,
       "modifiedAt": null,
@@ -800,12 +800,12 @@
       "platformAliases": [
         "game-4434"
       ],
-      "lastListSeenAt": "2026-11-24T05:14:09.281Z",
-      "lastBasicDetailCheckAt": "2026-11-24T05:14:09.281Z"
+      "lastListSeenAt": "2026-11-30T07:35:37.231Z",
+      "lastBasicDetailCheckAt": "2026-11-30T07:35:37.231Z"
     },
     {
       "firstSeen": "2026-11-16",
-      "lastChecked": "2026-11-24",
+      "lastChecked": "2026-11-30",
       "detailLastChecked": "2026-11-24",
       "publishedAt": null,
       "modifiedAt": null,
@@ -860,8 +860,108 @@
       "platformAliases": [
         "game-4421"
       ],
-      "lastListSeenAt": "2026-11-24T05:14:09.281Z",
-      "lastBasicDetailCheckAt": "2026-11-24T05:14:09.281Z"
+      "lastListSeenAt": "2026-11-30T07:35:37.231Z",
+      "lastBasicDetailCheckAt": "2026-11-30T07:35:37.231Z"
+    },
+    {
+      "id": "bk-4062",
+      "title": "제10회 충청남도협회장기배드민턴대회(토요일)",
+      "date": "2026.12.19",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "location": "원문 확인 필요",
+      "scopeEvidence": "생활체육 · 충남",
+      "sourceSites": [
+        "BKPLAY"
+      ],
+      "sourceLinks": [
+        {
+          "site": "BKPLAY",
+          "url": "https://sfa.bkplay.kr/tournament/detail.do?tnmtId=4062&tnmtRount=1"
+        },
+        {
+          "site": "첨부 요강",
+          "url": "https://sfa.bkplay.kr/tournament/detail.do?tnmtId=4062"
+        }
+      ],
+      "url": "https://sfa.bkplay.kr/tournament/detail.do?tnmtId=4062&tnmtRount=1",
+      "gradeLabel": "요강 확인 필요",
+      "status": "공개 목록 확인 · 잔여팀·실접수·상세 요강 미검증",
+      "registrationPeriod": "2026-11-25 ~ 2026-12-20",
+      "deadline": "2026-12-20 · 2026-11-25 ~ 2026-12-20",
+      "deadlineISO": "2026-12-20T23:59:00+09:00",
+      "method": "공지 사이트 표시와 실제 접수 방법이 다를 수 있습니다. 원문에서 확인하세요.",
+      "fee": "원문 확인 필요",
+      "host": "충청남도배드민턴협회",
+      "detailVerified": false,
+      "rulesVerified": false,
+      "verifiedFields": [
+        "registrationPeriod",
+        "deadline",
+        "deadlineISO",
+        "host"
+      ],
+      "deadlineTimeKnown": false,
+      "basicDetailHash": "b4651d2c464cae360d2a6e4cb786c18992a981f3c88c0e4bc3e60f86452547ed",
+      "include": true,
+      "scope": "chungcheong",
+      "scopeLabel": "충북·충남 도 단위",
+      "section": "new",
+      "firstSeen": "2026-11-30",
+      "lastListSeenAt": "2026-11-30T07:35:37.231Z",
+      "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
+      "conditions": "원문 상세 요강 미검증",
+      "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음"
+    },
+    {
+      "id": "bk-4063",
+      "title": "제10회 충청남도협회장기배드민턴대회(토요일)",
+      "date": "2026.12.20",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "location": "원문 확인 필요",
+      "scopeEvidence": "생활체육 · 충남",
+      "sourceSites": [
+        "BKPLAY"
+      ],
+      "sourceLinks": [
+        {
+          "site": "BKPLAY",
+          "url": "https://sfa.bkplay.kr/tournament/detail.do?tnmtId=4063&tnmtRount=1"
+        },
+        {
+          "site": "첨부 요강",
+          "url": "https://sfa.bkplay.kr/tournament/detail.do?tnmtId=4063"
+        }
+      ],
+      "url": "https://sfa.bkplay.kr/tournament/detail.do?tnmtId=4063&tnmtRount=1",
+      "gradeLabel": "요강 확인 필요",
+      "status": "공개 목록 확인 · 잔여팀·실접수·상세 요강 미검증",
+      "registrationPeriod": "2026-11-25 ~ 2026-12-20",
+      "deadline": "2026-12-20 · 2026-11-25 ~ 2026-12-20",
+      "deadlineISO": "2026-12-20T23:59:00+09:00",
+      "method": "공지 사이트 표시와 실제 접수 방법이 다를 수 있습니다. 원문에서 확인하세요.",
+      "fee": "원문 확인 필요",
+      "host": "충청남도배드민턴협회",
+      "detailVerified": false,
+      "rulesVerified": false,
+      "verifiedFields": [
+        "registrationPeriod",
+        "deadline",
+        "deadlineISO",
+        "host"
+      ],
+      "deadlineTimeKnown": false,
+      "basicDetailHash": "fd0488ba94e9b876658bb5d6f2c249a8199553ad651f6e33373a50fbda49f6f2",
+      "include": true,
+      "scope": "chungcheong",
+      "scopeLabel": "충북·충남 도 단위",
+      "section": "new",
+      "firstSeen": "2026-11-30",
+      "lastListSeenAt": "2026-11-30T07:35:37.231Z",
+      "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
+      "conditions": "원문 상세 요강 미검증",
+      "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음"
     }
   ],
   "sources": [
@@ -872,7 +972,7 @@
       "kind": "app",
       "coverage": "공식 공개 웹에서 전체 대회 목록 미확인",
       "status": "blocked",
-      "lastAttemptAt": "2026-11-24T05:14:09.281Z",
+      "lastAttemptAt": "2026-11-30T07:35:37.231Z",
       "lastSuccessAt": null,
       "baselineDate": "2026-11-23",
       "message": "공식 랜딩은 조회되지만 공개 대회 목록이 없어 자동 수집 불가. 앱·로그인·2차 출처를 성공으로 대체하지 않음.",
@@ -888,18 +988,18 @@
       "kind": "facecock",
       "coverage": "공개 대회 목록 페이지",
       "status": "ok",
-      "lastAttemptAt": "2026-11-24T05:14:09.281Z",
-      "lastSuccessAt": "2026-11-24T05:14:09.281Z",
+      "lastAttemptAt": "2026-11-30T07:35:37.231Z",
+      "lastSuccessAt": "2026-11-30T07:35:37.231Z",
       "baselineDate": "2026-11-23",
-      "message": "공개 목록 확인. 유효 행 21건, 예정 21건, 범위 내 6건. 새 항목의 급수·요강 미검증은 그대로 표시.",
+      "message": "공개 목록 확인. 유효 행 19건, 예정 19건, 범위 내 4건. 새 항목의 급수·요강 미검증은 그대로 표시.",
       "httpStatus": 200,
-      "finalUrl": "https://facecock.co.kr/page/?pid=game&page=2",
-      "listCount": 21,
-      "upcomingCount": 21,
-      "scopeEligibleCount": 6,
-      "detailChecks": 6,
+      "finalUrl": "https://facecock.co.kr/page/?pid=game",
+      "listCount": 19,
+      "upcomingCount": 19,
+      "scopeEligibleCount": 4,
+      "detailChecks": 4,
       "detailFailures": 0,
-      "requests": 8,
+      "requests": 5,
       "notes": []
     },
     {
@@ -909,15 +1009,15 @@
       "kind": "bkplay",
       "coverage": "현재 연도 공개 전체 목록",
       "status": "ok",
-      "lastAttemptAt": "2026-11-24T05:14:09.281Z",
-      "lastSuccessAt": "2026-11-24T05:14:09.281Z",
+      "lastAttemptAt": "2026-11-30T07:35:37.231Z",
+      "lastSuccessAt": "2026-11-30T07:35:37.231Z",
       "baselineDate": "2026-11-23",
-      "message": "공개 목록 확인. 유효 행 212건, 예정 15건, 범위 내 4건. 새 항목의 급수·요강 미검증은 그대로 표시.",
+      "message": "공개 목록 확인. 유효 행 214건, 예정 10건, 범위 내 5건. 새 항목의 급수·요강 미검증은 그대로 표시.",
       "httpStatus": 200,
       "finalUrl": "https://sfa.bkplay.kr/tournament/all/year/list.do",
-      "listCount": 212,
-      "upcomingCount": 15,
-      "scopeEligibleCount": 4,
+      "listCount": 214,
+      "upcomingCount": 10,
+      "scopeEligibleCount": 5,
       "detailChecks": 5,
       "detailFailures": 0,
       "requests": 6,
@@ -930,7 +1030,7 @@
       "kind": "sponet",
       "coverage": "전체 목록 미확인 · 개별 대회 접근과 구분",
       "status": "blocked",
-      "lastAttemptAt": "2026-11-24T05:14:09.281Z",
+      "lastAttemptAt": "2026-11-30T07:35:37.231Z",
       "lastSuccessAt": null,
       "baselineDate": "2026-11-23",
       "message": "전체 대회 목록 미확인. 루트/BM과 일부 개별 대회 접근은 구분하며 전체 조회 성공으로 간주하지 않음.",
@@ -946,7 +1046,7 @@
       "kind": "badmintongame",
       "coverage": "전국·충주·충북·충남 필터와 페이지 순회",
       "status": "failed",
-      "lastAttemptAt": "2026-11-24T05:14:09.281Z",
+      "lastAttemptAt": "2026-11-30T07:35:37.231Z",
       "lastSuccessAt": null,
       "baselineDate": "2026-11-23",
       "message": "HTTP/HTTPS 모두 조회 실패: apiRequestContext.get: Timeout 25000ms exceeded. / apiRequestContext.get: Timeout 25000ms exceeded.",
@@ -961,8 +1061,8 @@
       "kind": "ohmy",
       "coverage": "예정 대회 목록",
       "status": "ok",
-      "lastAttemptAt": "2026-11-24T05:14:09.281Z",
-      "lastSuccessAt": "2026-11-24T05:14:09.281Z",
+      "lastAttemptAt": "2026-11-30T07:35:37.231Z",
+      "lastSuccessAt": "2026-11-30T07:35:37.231Z",
       "baselineDate": "2026-11-23",
       "message": "공개 목록 확인. 유효 행 2건, 예정 2건, 범위 내 1건. 새 항목의 급수·요강 미검증은 그대로 표시.",
       "httpStatus": 200,
@@ -976,8 +1076,33 @@
       "notes": []
     }
   ],
-  "latestChanges": [],
+  "latestChanges": [
+    {
+      "id": "bk-4062",
+      "type": "new",
+      "title": "제10회 충청남도협회장기배드민턴대회(토요일)"
+    },
+    {
+      "id": "bk-4063",
+      "type": "new",
+      "title": "제10회 충청남도협회장기배드민턴대회(토요일)"
+    }
+  ],
   "history": [
+    {
+      "at": "2026-11-30T07:35:37.231Z",
+      "ok": [
+        "facecock",
+        "bkplay",
+        "ohmy"
+      ],
+      "failed": [
+        "wekkuk",
+        "sponet",
+        "badmintongame"
+      ],
+      "new": 2
+    },
     {
       "at": "2026-11-24T05:14:09.281Z",
       "ok": [
