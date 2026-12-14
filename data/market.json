@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "attemptedAt": "2026-12-07T07:31:22.837Z",
+  "attemptedAt": "2026-12-14T13:33:34.124Z",
   "lastSuccessfulRefreshAt": "2026-12-07T07:31:22.837Z",
   "refreshMode": "GitHub 주간 익명 공개 검색·재확인. 전체 시장 실시간 자료가 아닙니다.",
   "sources": [
     {
       "id": "joongna",
       "name": "중고나라 공개 페이지",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-07T07:31:22.837Z",
+      "status": "blocked",
+      "lastAttemptAt": "2026-12-14T13:33:34.124Z",
       "lastSuccessAt": "2026-12-07T07:31:22.837Z",
-      "message": "신규검색 2/2, 상세확인 8건, 실패 0건. 기존 자료와 확인 시각을 보존합니다.",
+      "message": "신규검색 0/2, 상세확인 0건, 실패 1건. 공개 출처의 접근 제한 응답을 확인해 추가 요청을 중단했습니다. 기존 자료와 확인 시각을 보존합니다.",
       "searchLinks": [
         {
           "category": "machine",

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "seedCheckedAt": "2026-11-23",
-  "lastAttemptAt": "2026-12-07T07:30:18.527Z",
-  "lastSuccessfulRefreshAt": "2026-12-07T07:30:18.527Z",
+  "lastAttemptAt": "2026-12-14T13:32:26.677Z",
+  "lastSuccessfulRefreshAt": "2026-12-14T13:32:26.677Z",
   "lastRun": {
-    "at": "2026-12-07T07:30:18.527Z",
+    "at": "2026-12-14T13:32:26.677Z",
     "event": "schedule",
-    "id": "47772255767",
+    "id": "49297956690",
     "attempt": "1",
-    "url": "https://github.com/whdcjs2225-hub/badminton-dashboard/actions/runs/47772255767",
+    "url": "https://github.com/whdcjs2225-hub/badminton-dashboard/actions/runs/49297956690",
     "probe": false
   },
   "tournaments": [
@@ -175,7 +175,7 @@
         "2026-11-23 host: 경상남도배드민턴협회 / 동일 · 후원 경남도·경남체육회·밀양시·밀양시체육회 · 협찬 요넥스 → 경상남도배드민턴협회"
       ],
       "conflicts": [],
-      "urgent": true,
+      "urgent": false,
       "section": "existing",
       "id": "bk-4055",
       "scope": "national",
@@ -228,7 +228,7 @@
       "modifiedAt": null,
       "changes": [],
       "conflicts": [],
-      "urgent": true,
+      "urgent": false,
       "section": "existing",
       "id": "wekkuk-fortis",
       "scope": "national",
@@ -266,7 +266,7 @@
       "modifiedAt": null,
       "changes": [],
       "conflicts": [],
-      "urgent": true,
+      "urgent": false,
       "section": "existing",
       "id": "wekkuk-hankyoreh",
       "scope": "national",
@@ -697,7 +697,7 @@
         "이의제기·선수교체 날짜가 이전 11/5·11/9 기준으로만 확인되어 새 일정 반영 여부 미확인",
         "주최: 상단 칠곡군 vs 본문 주최 칸 공란"
       ],
-      "urgent": true,
+      "urgent": false,
       "id": "bk-3989",
       "section": "existing",
       "scope": "national",
@@ -743,7 +743,7 @@
     },
     {
       "firstSeen": "2026-11-16",
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-14",
       "detailLastChecked": "2026-11-24",
       "publishedAt": null,
       "modifiedAt": null,
@@ -753,7 +753,7 @@
       "conflicts": [
         "사이트 접수 시작 11/10 vs PDF 11/12"
       ],
-      "urgent": true,
+      "urgent": false,
       "id": "game-4434",
       "section": "existing",
       "scope": "national",
@@ -800,12 +800,12 @@
       "platformAliases": [
         "game-4434"
       ],
-      "lastListSeenAt": "2026-12-07T07:30:18.527Z",
-      "lastBasicDetailCheckAt": "2026-12-07T07:30:18.527Z"
+      "lastListSeenAt": "2026-12-14T13:32:26.677Z",
+      "lastBasicDetailCheckAt": "2026-12-14T13:32:26.677Z"
     },
     {
       "firstSeen": "2026-11-16",
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-14",
       "detailLastChecked": "2026-11-24",
       "publishedAt": null,
       "modifiedAt": null,
@@ -813,7 +813,7 @@
         "2026-11-23 registrationPeriod: 11/4~12/14(월) 17:00 · 선착순 800팀 → 2026년 11월 4일 ~ 2026년 12월 14일"
       ],
       "conflicts": [],
-      "urgent": true,
+      "urgent": false,
       "id": "game-4421",
       "section": "existing",
       "scope": "national",
@@ -860,8 +860,8 @@
       "platformAliases": [
         "game-4421"
       ],
-      "lastListSeenAt": "2026-12-07T07:30:18.527Z",
-      "lastBasicDetailCheckAt": "2026-12-07T07:30:18.527Z"
+      "lastListSeenAt": "2026-12-14T13:32:26.677Z",
+      "lastBasicDetailCheckAt": "2026-12-14T13:32:26.677Z"
     },
     {
       "id": "bk-4062",
@@ -912,7 +912,7 @@
       "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
       "conditions": "원문 상세 요강 미검증",
       "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음",
-      "urgent": false
+      "urgent": true
     },
     {
       "id": "bk-4063",
@@ -963,7 +963,7 @@
       "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
       "conditions": "원문 상세 요강 미검증",
       "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음",
-      "urgent": false
+      "urgent": true
     },
     {
       "id": "game-4453",
@@ -1007,12 +1007,17 @@
       "include": true,
       "scope": "national chungcheong",
       "scopeLabel": "전국 · 충청권",
-      "section": "new",
+      "section": "existing",
       "firstSeen": "2026-12-07",
-      "lastListSeenAt": "2026-12-07T07:30:18.527Z",
+      "lastListSeenAt": "2026-12-14T13:32:26.677Z",
       "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
       "conditions": "원문 상세 요강 미검증",
       "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음",
+      "platformAliases": [
+        "game-4453"
+      ],
+      "lastChecked": "2026-12-14",
+      "lastBasicDetailCheckAt": "2026-12-14T13:32:26.677Z",
       "urgent": false
     },
     {
@@ -1057,12 +1062,17 @@
       "include": true,
       "scope": "national chungcheong",
       "scopeLabel": "전국 · 충청권",
-      "section": "new",
+      "section": "existing",
       "firstSeen": "2026-12-07",
-      "lastListSeenAt": "2026-12-07T07:30:18.527Z",
+      "lastListSeenAt": "2026-12-14T13:32:26.677Z",
       "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
       "conditions": "원문 상세 요강 미검증",
       "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음",
+      "platformAliases": [
+        "game-4449"
+      ],
+      "lastChecked": "2026-12-14",
+      "lastBasicDetailCheckAt": "2026-12-14T13:32:26.677Z",
       "urgent": false
     },
     {
@@ -1104,9 +1114,312 @@
       "include": true,
       "scope": "national chungcheong",
       "scopeLabel": "전국 · 충청권",
-      "section": "new",
+      "section": "existing",
       "firstSeen": "2026-12-07",
-      "lastListSeenAt": "2026-12-07T07:30:18.527Z",
+      "lastListSeenAt": "2026-12-14T13:32:26.677Z",
+      "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
+      "conditions": "원문 상세 요강 미검증",
+      "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음",
+      "platformAliases": [
+        "game-4451"
+      ],
+      "lastChecked": "2026-12-14",
+      "lastBasicDetailCheckAt": "2026-12-14T13:32:26.677Z",
+      "urgent": false
+    },
+    {
+      "id": "game-4456",
+      "title": "제2회 프리미크 오픈 전국 학생 배드민턴대회",
+      "date": "2027.01.23",
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "location": "[충남-보령시]",
+      "scopeEvidence": "전국 · 전국",
+      "sourceSites": [
+        "페이스콕"
+      ],
+      "sourceLinks": [
+        {
+          "site": "페이스콕",
+          "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4456"
+        },
+        {
+          "site": "첨부 요강",
+          "url": "https://drive.google.com/viewerng/viewer?embeded=true&url=https://facecock.co.kr/app/game_pdf.html?wr_id=4456"
+        }
+      ],
+      "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4456",
+      "gradeLabel": "요강 확인 필요",
+      "status": "공개 목록 확인 · 잔여팀·실접수·상세 요강 미검증",
+      "registrationPeriod": "2026년 12월 9일 ~ 2027년 1월 18일",
+      "deadline": "2027-01-18 · 2026년 12월 9일 ~ 2027년 1월 18일",
+      "deadlineISO": "2027-01-18T23:59:00+09:00",
+      "method": "공지 사이트 표시와 실제 접수 방법이 다를 수 있습니다. 원문에서 확인하세요.",
+      "fee": "원문 확인 필요",
+      "host": "원문 확인 필요",
+      "detailVerified": true,
+      "rulesVerified": false,
+      "verifiedFields": [
+        "registrationPeriod",
+        "deadline",
+        "deadlineISO"
+      ],
+      "deadlineTimeKnown": false,
+      "basicDetailHash": "13a1f3e9e00527ed0476d4946c0ad8aaa98538a9e670f9ec9ff737291f2f1de9",
+      "include": true,
+      "scope": "national chungcheong",
+      "scopeLabel": "전국 · 충청권",
+      "section": "new",
+      "firstSeen": "2026-12-14",
+      "lastListSeenAt": "2026-12-14T13:32:26.677Z",
+      "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
+      "conditions": "원문 상세 요강 미검증",
+      "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음",
+      "urgent": false
+    },
+    {
+      "id": "game-4455",
+      "title": "2027년 제2회 충주 스포츠팩토리 전국배드민턴대회",
+      "date": "2027.02.13–02.14",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-14",
+      "location": "1.청소년수련원 체육관(충북 충주시 중원대로 3324), 2호암2체육관(배드민턴전용구장)(충북 충주시 중원대로 3306)",
+      "scopeEvidence": "전국 · 전국",
+      "sourceSites": [
+        "페이스콕"
+      ],
+      "sourceLinks": [
+        {
+          "site": "페이스콕",
+          "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4455"
+        }
+      ],
+      "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4455",
+      "gradeLabel": "요강 확인 필요",
+      "status": "공개 목록 확인 · 잔여팀·실접수·상세 요강 미검증",
+      "registrationPeriod": "원문 확인 필요",
+      "deadline": "원문 확인 필요",
+      "deadlineISO": null,
+      "method": "공지 사이트 표시와 실제 접수 방법이 다를 수 있습니다. 원문에서 확인하세요.",
+      "fee": "원문 확인 필요",
+      "host": "원문 확인 필요",
+      "detailVerified": true,
+      "rulesVerified": false,
+      "verifiedFields": [
+        "location"
+      ],
+      "basicDetailHash": "df660b2dbc2188a317624cf3696e8db431f92f2f5f64cbac451f951a5a22ec13",
+      "include": true,
+      "scope": "national chungju chungcheong",
+      "scopeLabel": "전국 · 충주시 · 충청권",
+      "section": "new",
+      "firstSeen": "2026-12-14",
+      "lastListSeenAt": "2026-12-14T13:32:26.677Z",
+      "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
+      "conditions": "원문 상세 요강 미검증",
+      "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음",
+      "urgent": false
+    },
+    {
+      "id": "game-4460",
+      "title": "제10회 프리미크 오픈 전국배드민턴대회",
+      "date": "2027.02.27–02.28",
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-28",
+      "location": "[충남-천안시]",
+      "scopeEvidence": "전국 · 전국",
+      "sourceSites": [
+        "페이스콕"
+      ],
+      "sourceLinks": [
+        {
+          "site": "페이스콕",
+          "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4460"
+        }
+      ],
+      "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4460",
+      "gradeLabel": "요강 확인 필요",
+      "status": "공개 목록 확인 · 잔여팀·실접수·상세 요강 미검증",
+      "registrationPeriod": "원문 확인 필요",
+      "deadline": "원문 확인 필요",
+      "deadlineISO": null,
+      "method": "공지 사이트 표시와 실제 접수 방법이 다를 수 있습니다. 원문에서 확인하세요.",
+      "fee": "원문 확인 필요",
+      "host": "원문 확인 필요",
+      "detailVerified": true,
+      "rulesVerified": false,
+      "verifiedFields": [],
+      "basicDetailHash": "b70f9eb2af5bef184ae8be770efdc12de103f1ed27248fda03c122cd60f8aefd",
+      "include": true,
+      "scope": "national chungcheong",
+      "scopeLabel": "전국 · 충청권",
+      "section": "new",
+      "firstSeen": "2026-12-14",
+      "lastListSeenAt": "2026-12-14T13:32:26.677Z",
+      "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
+      "conditions": "원문 상세 요강 미검증",
+      "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음",
+      "urgent": false
+    },
+    {
+      "id": "game-4464",
+      "title": "제13회 속초설악배 오픈 배드민턴대회",
+      "date": "2027.04.10–04.11",
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-11",
+      "location": "[강원-속초시]",
+      "scopeEvidence": "전국 · 전국",
+      "sourceSites": [
+        "페이스콕"
+      ],
+      "sourceLinks": [
+        {
+          "site": "페이스콕",
+          "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4464"
+        }
+      ],
+      "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4464",
+      "gradeLabel": "요강 확인 필요",
+      "status": "공개 목록 확인 · 잔여팀·실접수·상세 요강 미검증",
+      "registrationPeriod": "원문 확인 필요",
+      "deadline": "원문 확인 필요",
+      "deadlineISO": null,
+      "method": "공지 사이트 표시와 실제 접수 방법이 다를 수 있습니다. 원문에서 확인하세요.",
+      "fee": "원문 확인 필요",
+      "host": "원문 확인 필요",
+      "detailVerified": true,
+      "rulesVerified": false,
+      "verifiedFields": [],
+      "basicDetailHash": "4dd8fb1e2b5726ae6ebebd2d61499f2c5585605b8f7d606bcbb7d2c170c0b616",
+      "include": true,
+      "scope": "national",
+      "scopeLabel": "전국",
+      "section": "new",
+      "firstSeen": "2026-12-14",
+      "lastListSeenAt": "2026-12-14T13:32:26.677Z",
+      "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
+      "conditions": "원문 상세 요강 미검증",
+      "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음",
+      "urgent": false
+    },
+    {
+      "id": "game-4463",
+      "title": "제22회 원주치악배 전국 배드민턴대회",
+      "date": "2027.07.03–07.04",
+      "startDate": "2027-07-03",
+      "endDate": "2027-07-04",
+      "location": "[강원-원주시]",
+      "scopeEvidence": "전국 · 전국",
+      "sourceSites": [
+        "페이스콕"
+      ],
+      "sourceLinks": [
+        {
+          "site": "페이스콕",
+          "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4463"
+        }
+      ],
+      "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4463",
+      "gradeLabel": "요강 확인 필요",
+      "status": "공개 목록 확인 · 잔여팀·실접수·상세 요강 미검증",
+      "registrationPeriod": "원문 확인 필요",
+      "deadline": "원문 확인 필요",
+      "deadlineISO": null,
+      "method": "공지 사이트 표시와 실제 접수 방법이 다를 수 있습니다. 원문에서 확인하세요.",
+      "fee": "원문 확인 필요",
+      "host": "원문 확인 필요",
+      "detailVerified": true,
+      "rulesVerified": false,
+      "verifiedFields": [],
+      "basicDetailHash": "4bf29e00a42ba7bb054ae9d492312eb869fd06029ce4d7b1910f11dfb0e3985f",
+      "include": true,
+      "scope": "national",
+      "scopeLabel": "전국",
+      "section": "new",
+      "firstSeen": "2026-12-14",
+      "lastListSeenAt": "2026-12-14T13:32:26.677Z",
+      "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
+      "conditions": "원문 상세 요강 미검증",
+      "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음",
+      "urgent": false
+    },
+    {
+      "id": "game-4457",
+      "title": "제21회 횡성한우배 오픈 생활체육 배드민턴대회",
+      "date": "2027.08.28–08.29",
+      "startDate": "2027-08-28",
+      "endDate": "2027-08-29",
+      "location": "[강원-횡성군]",
+      "scopeEvidence": "전국 · 전국",
+      "sourceSites": [
+        "페이스콕"
+      ],
+      "sourceLinks": [
+        {
+          "site": "페이스콕",
+          "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4457"
+        }
+      ],
+      "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4457",
+      "gradeLabel": "요강 확인 필요",
+      "status": "공개 목록 확인 · 잔여팀·실접수·상세 요강 미검증",
+      "registrationPeriod": "원문 확인 필요",
+      "deadline": "원문 확인 필요",
+      "deadlineISO": null,
+      "method": "공지 사이트 표시와 실제 접수 방법이 다를 수 있습니다. 원문에서 확인하세요.",
+      "fee": "원문 확인 필요",
+      "host": "원문 확인 필요",
+      "detailVerified": true,
+      "rulesVerified": false,
+      "verifiedFields": [],
+      "basicDetailHash": "dde1221f3b3a6fc85d0dace84724f9dee0a771eeb563da9473b430258ae82e82",
+      "include": true,
+      "scope": "national",
+      "scopeLabel": "전국",
+      "section": "new",
+      "firstSeen": "2026-12-14",
+      "lastListSeenAt": "2026-12-14T13:32:26.677Z",
+      "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
+      "conditions": "원문 상세 요강 미검증",
+      "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음",
+      "urgent": false
+    },
+    {
+      "id": "game-4458",
+      "title": "제7회 횡성 오픈 배드민턴 대회",
+      "date": "2027.12.11–12.12",
+      "startDate": "2027-12-11",
+      "endDate": "2027-12-12",
+      "location": "[강원-횡성군]",
+      "scopeEvidence": "전국 · 전국",
+      "sourceSites": [
+        "페이스콕"
+      ],
+      "sourceLinks": [
+        {
+          "site": "페이스콕",
+          "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4458"
+        }
+      ],
+      "url": "https://facecock.co.kr/page/index.php?pid=game_view&ga_id=4458",
+      "gradeLabel": "요강 확인 필요",
+      "status": "공개 목록 확인 · 잔여팀·실접수·상세 요강 미검증",
+      "registrationPeriod": "원문 확인 필요",
+      "deadline": "원문 확인 필요",
+      "deadlineISO": null,
+      "method": "공지 사이트 표시와 실제 접수 방법이 다를 수 있습니다. 원문에서 확인하세요.",
+      "fee": "원문 확인 필요",
+      "host": "원문 확인 필요",
+      "detailVerified": true,
+      "rulesVerified": false,
+      "verifiedFields": [],
+      "basicDetailHash": "ef37f540d200d899c5bc6d8f8a36af18a6078a84078c13824d6761ad09a9b78c",
+      "include": true,
+      "scope": "national",
+      "scopeLabel": "전국",
+      "section": "new",
+      "firstSeen": "2026-12-14",
+      "lastListSeenAt": "2026-12-14T13:32:26.677Z",
       "grade": "자동 목록 수집만 완료했습니다. 참가 자격·급수·입상·승급 기준은 원문 요강에서 확인해야 합니다.",
       "conditions": "원문 상세 요강 미검증",
       "unknowns": "목록에서 확인되지 않은 내용은 추정하지 않음",
@@ -1121,7 +1434,7 @@
       "kind": "app",
       "coverage": "공식 공개 웹에서 전체 대회 목록 미확인",
       "status": "blocked",
-      "lastAttemptAt": "2026-12-07T07:30:18.527Z",
+      "lastAttemptAt": "2026-12-14T13:32:26.677Z",
       "lastSuccessAt": null,
       "baselineDate": "2026-11-23",
       "message": "공식 랜딩은 조회되지만 공개 대회 목록이 없어 자동 수집 불가. 앱·로그인·2차 출처를 성공으로 대체하지 않음.",
@@ -1137,18 +1450,18 @@
       "kind": "facecock",
       "coverage": "공개 대회 목록 페이지",
       "status": "ok",
-      "lastAttemptAt": "2026-12-07T07:30:18.527Z",
-      "lastSuccessAt": "2026-12-07T07:30:18.527Z",
+      "lastAttemptAt": "2026-12-14T13:32:26.677Z",
+      "lastSuccessAt": "2026-12-14T13:32:26.677Z",
       "baselineDate": "2026-11-23",
-      "message": "공개 목록 확인. 유효 행 14건, 예정 14건, 범위 내 6건. 새 항목의 급수·요강 미검증은 그대로 표시.",
+      "message": "공개 목록 확인. 유효 행 16건, 예정 16건, 범위 내 12건. 새 항목의 급수·요강 미검증은 그대로 표시.",
       "httpStatus": 200,
       "finalUrl": "https://facecock.co.kr/page/?pid=game",
-      "listCount": 14,
-      "upcomingCount": 14,
-      "scopeEligibleCount": 6,
-      "detailChecks": 6,
+      "listCount": 16,
+      "upcomingCount": 16,
+      "scopeEligibleCount": 12,
+      "detailChecks": 12,
       "detailFailures": 0,
-      "requests": 7,
+      "requests": 13,
       "notes": []
     },
     {
@@ -1158,18 +1471,18 @@
       "kind": "bkplay",
       "coverage": "현재 연도 공개 전체 목록",
       "status": "ok",
-      "lastAttemptAt": "2026-12-07T07:30:18.527Z",
-      "lastSuccessAt": "2026-12-07T07:30:18.527Z",
+      "lastAttemptAt": "2026-12-14T13:32:26.677Z",
+      "lastSuccessAt": "2026-12-14T13:32:26.677Z",
       "baselineDate": "2026-11-23",
-      "message": "공개 목록 확인. 유효 행 216건, 예정 8건, 범위 내 2건. 새 항목의 급수·요강 미검증은 그대로 표시.",
+      "message": "공개 목록 확인. 유효 행 217건, 예정 6건, 범위 내 0건. 새 항목의 급수·요강 미검증은 그대로 표시.",
       "httpStatus": 200,
       "finalUrl": "https://sfa.bkplay.kr/tournament/all/year/list.do",
-      "listCount": 216,
-      "upcomingCount": 8,
-      "scopeEligibleCount": 2,
-      "detailChecks": 2,
+      "listCount": 217,
+      "upcomingCount": 6,
+      "scopeEligibleCount": 0,
+      "detailChecks": 0,
       "detailFailures": 0,
-      "requests": 3,
+      "requests": 1,
       "notes": []
     },
     {
@@ -1179,7 +1492,7 @@
       "kind": "sponet",
       "coverage": "전체 목록 미확인 · 개별 대회 접근과 구분",
       "status": "blocked",
-      "lastAttemptAt": "2026-12-07T07:30:18.527Z",
+      "lastAttemptAt": "2026-12-14T13:32:26.677Z",
       "lastSuccessAt": null,
       "baselineDate": "2026-11-23",
       "message": "전체 대회 목록 미확인. 루트/BM과 일부 개별 대회 접근은 구분하며 전체 조회 성공으로 간주하지 않음.",
@@ -1195,7 +1508,7 @@
       "kind": "badmintongame",
       "coverage": "전국·충주·충북·충남 필터와 페이지 순회",
       "status": "failed",
-      "lastAttemptAt": "2026-12-07T07:30:18.527Z",
+      "lastAttemptAt": "2026-12-14T13:32:26.677Z",
       "lastSuccessAt": null,
       "baselineDate": "2026-11-23",
       "message": "HTTP/HTTPS 모두 조회 실패: apiRequestContext.get: Timeout 25000ms exceeded. / apiRequestContext.get: Timeout 25000ms exceeded.",
@@ -1210,8 +1523,8 @@
       "kind": "ohmy",
       "coverage": "예정 대회 목록",
       "status": "ok",
-      "lastAttemptAt": "2026-12-07T07:30:18.527Z",
-      "lastSuccessAt": "2026-12-07T07:30:18.527Z",
+      "lastAttemptAt": "2026-12-14T13:32:26.677Z",
+      "lastSuccessAt": "2026-12-14T13:32:26.677Z",
       "baselineDate": "2026-11-23",
       "message": "공개 목록 확인. 유효 행 1건, 예정 1건, 범위 내 0건. 새 항목의 급수·요강 미검증은 그대로 표시.",
       "httpStatus": 200,
@@ -1227,22 +1540,56 @@
   ],
   "latestChanges": [
     {
-      "id": "game-4453",
+      "id": "game-4456",
       "type": "new",
-      "title": "제2회 X10 화이트&블루배 배드민턴대회"
+      "title": "제2회 프리미크 오픈 전국 학생 배드민턴대회"
     },
     {
-      "id": "game-4449",
+      "id": "game-4455",
       "type": "new",
-      "title": "제2회 특별한 청양&루틴 전국배드민턴대회"
+      "title": "2027년 제2회 충주 스포츠팩토리 전국배드민턴대회"
     },
     {
-      "id": "game-4451",
+      "id": "game-4460",
       "type": "new",
-      "title": "2027 포티스 전국 초중고학생 배드민턴대회"
+      "title": "제10회 프리미크 오픈 전국배드민턴대회"
+    },
+    {
+      "id": "game-4464",
+      "type": "new",
+      "title": "제13회 속초설악배 오픈 배드민턴대회"
+    },
+    {
+      "id": "game-4463",
+      "type": "new",
+      "title": "제22회 원주치악배 전국 배드민턴대회"
+    },
+    {
+      "id": "game-4457",
+      "type": "new",
+      "title": "제21회 횡성한우배 오픈 생활체육 배드민턴대회"
+    },
+    {
+      "id": "game-4458",
+      "type": "new",
+      "title": "제7회 횡성 오픈 배드민턴 대회"
     }
   ],
   "history": [
+    {
+      "at": "2026-12-14T13:32:26.677Z",
+      "ok": [
+        "facecock",
+        "bkplay",
+        "ohmy"
+      ],
+      "failed": [
+        "wekkuk",
+        "sponet",
+        "badmintongame"
+      ],
+      "new": 7
+    },
     {
       "at": "2026-12-07T07:30:18.527Z",
       "ok": [
